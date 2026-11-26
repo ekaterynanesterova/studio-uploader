@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio Uploader</title>
+<style>
+  :root { --bg:#fbfaf7; --fg:#1d1d1f; --muted:#5e5e66; --line:#e3e0d8; --accent:#b3261e; --card:#ffffff; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#141416; --fg:#ececef; --muted:#a0a0aa; --line:#2c2c31; --accent:#ff6b5e; --card:#1c1c1f; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.6 system-ui, sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:64px 16px 80px; }
+  a { color:var(--accent); }
+  .badge { display:inline-flex; align-items:center; gap:8px; font-size:13px; font-weight:600; color:var(--muted); border:1px solid var(--line); border-radius:999px; padding:4px 12px; }
+  .badge i { width:18px; height:12px; border-radius:3px; background:#ff0000; position:relative; }
+  .badge i::after { content:""; position:absolute; left:7px; top:3px; border-left:5px solid #fff; border-top:3px solid transparent; border-bottom:3px solid transparent; }
+  h1 { font-size:56px; line-height:1; letter-spacing:-.03em; margin:22px 0 14px; }
+  .lead { font:20px/1.5 Georgia, serif; color:var(--muted); max-width:600px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(160px, 1fr)); gap:14px; margin:40px 0; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px; }
+  .card b { display:block; margin-bottom:4px; }
+  .card span { color:var(--muted); font-size:15px; }
+  .note { font-size:15px; color:var(--muted); border-left:3px solid var(--accent); padding-left:14px; }
+  footer { margin-top:56px; padding-top:16px; border-top:1px solid var(--line); color:var(--muted); font-size:14px; display:flex; flex-wrap:wrap; gap:18px; }
+</style>
+</head>
+<body>
+<main>
+<span class="badge">Uses YouTube API Services</span>
+<h1>Studio Uploader</h1>
+<p class="lead">A private tool that publishes the videos of an independent creator to the creator's own YouTube channels on schedule.</p>
+
+<div class="grid">
+  <div class="card"><b>Scheduled uploads</b><span>Uploads finished videos as private with a scheduled publish time.</span></div>
+  <div class="card"><b>Metadata &amp; thumbnails</b><span>Sets titles, descriptions, tags and thumbnails, and reschedules videos.</span></div>
+  <div class="card"><b>Comment replies</b><span>Posts the creator's replies to comments on the creator's own videos.</span></div>
+  <div class="card"><b>Own analytics</b><span>Reads statistics of the creator's own channels to plan the next videos.</span></div>
+</div>
+
+<p class="note">The tool runs only on the creator's own computer, is used only by the creator, and accesses only channels the creator owns, after signing in with Google. It is not available to other users.</p>
+
+<footer>
+  <a href="privacy.html">Privacy Policy</a>
+  <a href="terms.html">Terms of Service</a>
+  <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>
+  <a href="https://policies.google.com/privacy">Google Privacy Policy</a>
+</footer>
+</main>
+</body>
+</html>
